@@ -1,0 +1,252 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap");
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: #263b32;
+}
+
+/* Header */
+
+header {
+    background-color: #16352b;
+    color: white;
+    padding: 24px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b6d8a8;
+}
+
+/* Hero Section */
+
+.hero-section {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("../images/georgia.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    height: 100vh;
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    padding: 100px 20px 20px;
+}
+
+.hero-content {
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    animation: appear 1s ease;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.hero-btn {
+    background-color: #d5e8c5;
+    color: #16352b;
+    padding: 14px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+.hero-label {
+    position: absolute;
+    bottom: 35px;
+    right: 40px;
+
+    color: white;
+    border: 2px solid white;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+/* Cards Section */
+
+.cards-section {
+    padding: 90px 5%;
+    text-align: center;
+    background-color: #f4f6f0;
+}
+
+.cards-section h2 {
+    color: #16352b;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-text {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 45px;
+}
+
+/* CSS Grid */
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    justify-items: center;
+}
+
+.card {
+    width: 100%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    position: relative;
+    transition: 0.4s;
+
+    box-shadow: 0 5px 20px #00000018;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #16352b;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Footer */
+
+footer {
+    background-color: #16352b;
+    color: white;
+    padding: 30px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+/* Animation */
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
