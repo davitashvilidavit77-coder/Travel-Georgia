@@ -1,3 +1,3 @@
 # Travel-Georgia
 
-## live-link: https://github.com/davitashvilidavit77-coder/Travel-Georgia
+## live-link: https://davitashvilidavit77-coder.github.io/Travel-Georgia/
